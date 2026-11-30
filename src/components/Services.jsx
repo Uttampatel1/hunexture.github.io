@@ -34,6 +34,7 @@ const Services = () => (
 
       <div className="svc-all">
         <Link to="/services/" className="bp-btn bp-btn-ghost">Compare all services</Link>
+        <Link to="/hire/" className="bp-btn bp-btn-ghost">Hire developers</Link>
       </div>
     </div>
   </section>

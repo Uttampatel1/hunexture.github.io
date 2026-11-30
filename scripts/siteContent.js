@@ -177,6 +177,7 @@ const buildDoc = (seo) => {
         P(seo.description),
         ...list('Services', linkList(f.services)),
         ...list('AI and machine learning', linkList(f.ai)),
+        ...list('Hire developers', hireData.map((h) => ({ b: h.h1.charAt(0).toUpperCase() + h.h1.slice(1), href: link(`/hire/${h.slug}`) }))),
         ...list('Industries', f.industries.map((i) => ({ t: i.name, href: i.url }))),
         ...list('How we work', f.practices.map((p) => ({ b: p.title, t: p.description }))),
         ...list('Engagement models', f.engagementModels.map((m) => ({ b: m.name, t: `${m.howItWorks} Best for: ${m.bestFor}. Pricing basis: ${m.pricing}.` }))),
