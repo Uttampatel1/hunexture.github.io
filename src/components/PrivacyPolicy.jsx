@@ -83,7 +83,7 @@ const PrivacyPolicy = () => {
             <p>
               We use cookies and similar tracking technologies to track activity on our website and store certain information. You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent. However, if you do not accept cookies, you may not be able to use some portions of our website.
             </p>
-            <p>For more information about our use of cookies, please see our <a href="/cookie-policy">Cookie Policy</a>.</p>
+            <p>For more information about our use of cookies, please see our <a href="/cookie-policy/">Cookie Policy</a>.</p>
           </section>
 
           <section className="legal-section">

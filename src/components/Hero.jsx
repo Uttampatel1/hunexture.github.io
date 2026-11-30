@@ -6,7 +6,7 @@ import './Hero.css'
 import './HeroMotion.css'
 
 // split so each word can animate in; the heading text stays unchanged
-const headline = ['AI', 'software,', 'engineered', 'to']
+const headline = ['Software,', 'apps', 'and', 'AI,', 'engineered', 'to']
 
 // The delivery pipeline drawn as an engineering schematic.
 // Stages are a real sequence, so they are numbered.
@@ -32,8 +32,9 @@ const Hero = () => (
             <span className="hl-mark">spec.</span>
           </h1>
           <p className="bp-hero-lede">
-            Hunexture designs, builds and runs AI-powered products for startups and growing
-            businesses. You get a clear plan, a working demo every two weeks, and code you own.
+            Hunexture is an IT company in Ahmedabad. We design, build and run custom software,
+            websites, mobile apps and AI features for startups and growing businesses. You get a
+            clear plan, a working demo every two weeks, and code you own.
           </p>
           <div className="bp-hero-actions">
             <a href="#contact" className="bp-btn bp-btn-primary">Book a discovery call</a>

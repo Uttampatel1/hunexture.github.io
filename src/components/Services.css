@@ -6,6 +6,10 @@
   border-top: 1px solid var(--line-strong);
 }
 
+.svc-all {
+  margin-top: var(--space-8);
+}
+
 .svc-row {
   border-bottom: 1px solid var(--line);
 }

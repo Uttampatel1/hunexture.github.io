@@ -73,3 +73,6 @@ export const portfolioNav = [
   { id: 23, slug: "conversion-rate-optimisation", title: "Conversion Rate Optimisation Program", category: "marketing", categoryLabel: "Digital Marketing", shortDescription: "Research-led testing program for a lead-generation website.", tags: ["GA4","A/B Testing","Analytics","UX Research"] },
 ]
 
+// Core software services first; AI is one of them.
+const ORDER = ['web-development', 'app-development', 'ai-solutions', 'cloud-integration', 'uiux-design', 'digital-marketing']
+servicesNav.sort((a, b) => ORDER.indexOf(a.slug) - ORDER.indexOf(b.slug))

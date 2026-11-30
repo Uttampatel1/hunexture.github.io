@@ -11,6 +11,11 @@ import './PageKit.css'
 import './AIDetail.css'
 import './AISolutionsPage.css'
 import './brand.css'
+import RelatedLinks from './RelatedLinks'
+import { relatedForService } from '../data/related'
+import { servicesData } from '../data/servicesData'
+
+const { faq } = servicesData.find((s) => s.slug === 'ai-solutions')
 
 
 const expertiseData = [
@@ -228,7 +233,7 @@ const AISolutionsPage = () => {
                             const Icon = ai.icon
                             return (
                                 <li key={ai.slug}>
-                                    <Link to={`/ai/${ai.slug}`} className="aisp-card brand-card">
+                                    <Link to={`/ai/${ai.slug}/`} className="aisp-card brand-card">
                                         <span className="aisp-card-top">
                                             <span className="aisp-card-ico" aria-hidden="true"><Icon /></span>
                                             <span className="aisp-card-n" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
@@ -305,7 +310,7 @@ const AISolutionsPage = () => {
                     <ul className="aisp-ind" data-reveal data-reveal-stagger>
                         {industries.map((ind) => (
                             <li key={ind.slug}>
-                                <Link to={`/industries/${ind.slug}`}>
+                                <Link to={`/industries/${ind.slug}/`}>
                                     <h3>{ind.title}</h3>
                                     <p>{ind.desc}</p>
                                     <span aria-hidden="true"><FaArrowRight /></span>
@@ -374,6 +379,23 @@ const AISolutionsPage = () => {
                     </div>
                 </div>
             </section>
+        <section className="aid-section" aria-labelledby="aisp-faq">
+                <div className="aid-wrap">
+                    <div className="aid-head">
+                        <h2 id="aisp-faq">Questions about AI projects</h2>
+                    </div>
+                    <div className="rl-faq">
+                        {faq.map((item) => (
+                            <details key={item.question}>
+                                <summary>{item.question}</summary>
+                                <p>{item.answer}</p>
+                            </details>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
+            <RelatedLinks groups={relatedForService('ai-solutions')} />
         </main>
     )
 }

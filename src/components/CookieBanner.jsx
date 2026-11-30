@@ -35,7 +35,7 @@ const CookieBanner = () => {
           <p>
             We use cookies to enhance your experience and analyze site traffic.
             By clicking "Accept All", you consent to our use of cookies.{' '}
-            <a href="/cookie-policy" className="cookie-link">Learn more</a>
+            <a href="/cookie-policy/" className="cookie-link">Learn more</a>
           </p>
         </div>
         <div className="cookie-actions">

@@ -3,11 +3,11 @@ import './TechMarquee.css'
 
 // Technologies listed on the service and AI pages, as an endless strip.
 const tools = [
-  ['OpenAI', 'openai'], ['Anthropic', 'anthropic'], ['Gemini', 'gemini'], ['Llama', 'llama'],
-  ['Mistral', 'mistral'], ['TensorFlow', 'tensorflow'], ['OpenCV', 'opencv'], ['AWS', 'aws'],
-  ['Google Cloud', 'gcp'], ['Azure', 'azure'], ['Docker', 'docker'], ['Kubernetes', 'kubernetes'],
-  ['Terraform', 'terraform'], ['Node.js', 'nodedotjs'], ['React Native', 'reactnative'],
-  ['MongoDB', 'mongodb'], ['Firebase', 'firebase'], ['Figma', 'figma'], ['n8n', 'n8n']
+  ['Node.js', 'nodedotjs'], ['React Native', 'reactnative'], ['Android', 'android'], ['iOS', 'ios'],
+  ['Java', 'java'], ['.NET', 'dotnet'], ['PHP', 'php'], ['WordPress', 'wordpress'], ['Shopify', 'shopify'],
+  ['MySQL', 'mysql'], ['MongoDB', 'mongodb'], ['Firebase', 'firebase'], ['AWS', 'aws'], ['Google Cloud', 'gcp'],
+  ['Azure', 'azure'], ['Docker', 'docker'], ['Kubernetes', 'kubernetes'], ['Figma', 'figma'],
+  ['OpenAI', 'openai'], ['Gemini', 'gemini'], ['TensorFlow', 'tensorflow']
 ]
 
 const Row = ({ copy }) => (

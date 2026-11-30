@@ -515,3 +515,7 @@ export const getServiceBySlug = (slug) => {
 export const getAllServiceSlugs = () => {
   return servicesData.map(service => service.slug);
 };
+
+// Core software services first; AI is one of them.
+const ORDER = ['web-development', 'app-development', 'ai-solutions', 'cloud-integration', 'uiux-design', 'digital-marketing']
+servicesData.sort((a, b) => ORDER.indexOf(a.slug) - ORDER.indexOf(b.slug))

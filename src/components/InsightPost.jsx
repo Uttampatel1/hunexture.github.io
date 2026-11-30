@@ -1,6 +1,8 @@
 import React, { useEffect, useMemo, useState } from 'react'
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
 import { getAllArticles, getArticle, formatDate, sectionId } from '../data/articles'
+import RelatedLinks from './RelatedLinks'
+import { relatedForArticle } from '../data/related'
 import './PageKit.css'
 import './InsightsList.css'
 import './InsightPost.css'
@@ -25,7 +27,7 @@ const InsightPost = () => {
     return () => io.disconnect()
   }, [post])
 
-  if (!post) return <Navigate to="/insights" replace />
+  if (!post) return <Navigate to="/insights/" replace />
 
   const related = all.filter((p) => p.slug !== post.slug)
     .sort((a, b) => (b.category === post.category) - (a.category === post.category)).slice(0, 3)
@@ -41,7 +43,7 @@ const InsightPost = () => {
       <header className="pk-hero ip-hero" aria-labelledby="ip-title">
         <div className="pk-hero-inner ip-hero-inner">
           <p className="pk-eyebrow pk-crumbs">
-            <Link to="/insights">Insights</Link><span aria-hidden="true">/</span><span>{post.category}</span>
+            <Link to="/insights/">Insights</Link><span aria-hidden="true">/</span><span>{post.category}</span>
           </p>
           <h1 id="ip-title" className="pk-title brand-title brand-fade-up">{post.title}</h1>
           <p className="pk-lede brand-fade-up brand-delay-1">{post.description}</p>
@@ -91,6 +93,8 @@ const InsightPost = () => {
         </div>
       </section>
 
+      <RelatedLinks groups={relatedForArticle(post.slug)} />
+
       <section className="pk-section pk-section--sunk" aria-labelledby="ip-related">
         <div className="pk-wrap">
           <div className="pk-head" data-reveal>
@@ -99,7 +103,7 @@ const InsightPost = () => {
           <ul className="pk-grid" data-reveal data-reveal-stagger>
             {related.map((p) => (
               <li key={p.slug}>
-                <Link to={`/insights/${p.slug}`} className="pk-card brand-card">
+                <Link to={`/insights/${p.slug}/`} className="pk-card brand-card">
                   <span className="pk-card-top">
                     <span className="ins-cat">{p.category}</span>
                     <span className="ins-read">{p.readMinutes} min read</span>

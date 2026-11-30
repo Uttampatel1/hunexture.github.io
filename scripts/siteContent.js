@@ -11,6 +11,7 @@ const { industriesData } = require('../src/data/industriesData')
 const { industryExtra } = require('../src/data/industryExtra')
 const { portfolioData } = require('../src/data/portfolioData')
 const { articles, formatDate } = require('../src/data/articles')
+const { relatedForService, relatedForArticle, relatedForProject } = require('../src/data/related')
 
 const link = (path) => `${SITE_URL}${path}/`
 const clean = (s) => String(s == null ? '' : s).trim()
@@ -43,7 +44,7 @@ const factsBlocks = () => {
     H2('Who we are'),
     UL([
       { b: 'Name', t: f.name },
-      { b: 'Type', t: 'Software, AI and web development company' },
+      { b: 'Type', t: 'IT company: software, web, mobile app, cloud and AI development' },
       { b: 'Location', t: f.location },
       { b: 'Serves', t: 'Startups, SMEs and enterprises worldwide' },
       ...f.stats.map((s) => ({ b: s.label, t: `${s.value} (company-reported)` })),
@@ -146,6 +147,7 @@ const article = (slug) => {
 }
 
 const indexOf = (title, rows) => [H2(title), UL(rows)]
+const relatedBlocks = (groups) => groups.flatMap((g) => list(g.title, g.links.map((l) => ({ b: l.label, t: l.description, href: link(l.path.replace(/\/$/, '')) }))))
 
 const buildDoc = (seo) => {
   const path = seo.path
@@ -178,11 +180,11 @@ const buildDoc = (seo) => {
       return [P('Illustrative example projects. Metrics shown on the site are illustrative, not verified client results.'), UL(portfolioData.map((p) => ({ b: p.title, t: p.shortDescription, href: link(`/portfolio/${p.slug}`) })))]
     if (path === '/insights')
       return indexOf('Articles', articles.map((a) => ({ b: a.title, t: a.description, href: link(`/insights/${a.slug}`) })))
-    if (seg[0] === 'services' && seg[1]) return service(seg[1])
+    if (seg[0] === 'services' && seg[1]) return [...service(seg[1]), ...relatedBlocks(relatedForService(seg[1]))]
     if (seg[0] === 'ai' && seg[1]) return aiSolution(seg[1])
     if (seg[0] === 'industries' && seg[1]) return industry(seg[1])
-    if (seg[0] === 'portfolio' && seg[1]) return portfolio(seg[1])
-    if (seg[0] === 'insights' && seg[1]) return article(seg[1])
+    if (seg[0] === 'portfolio' && seg[1]) return [...portfolio(seg[1]), ...relatedBlocks(relatedForProject((portfolioData.find((p) => p.slug === seg[1]) || {}).category))]
+    if (seg[0] === 'insights' && seg[1]) return [...article(seg[1]), ...relatedBlocks(relatedForArticle(seg[1]))]
   } catch (e) {
     console.warn(`siteContent: fallback for ${path}: ${e.message}`)
   }

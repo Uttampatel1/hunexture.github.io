@@ -10,6 +10,8 @@ import { ServiceSchematic } from './ServiceSchematic'
 import './ServiceDetail.css'
 import './WebDevelopmentPage.css'
 import './brand.css'
+import RelatedLinks from './RelatedLinks'
+import { relatedForService } from '../data/related'
 
 
 const WebDevelopmentPage = () => {
@@ -318,6 +320,8 @@ const WebDevelopmentPage = () => {
                     </div>
                 </section>
             )}
+
+            <RelatedLinks groups={relatedForService(service.slug)} />
 
             {/* ─── Bottom Call To Action ───────────────────────────────── */}
             <section className="sd-cta">

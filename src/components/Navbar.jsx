@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react'
-import { useNavigate, useLocation } from 'react-router-dom'
+import { useNavigate, useLocation, Link } from 'react-router-dom'
 import { FaChevronDown } from 'react-icons/fa'
 import Logo from './Logo'
 import { industriesNav as industriesData } from '../data/navIndex'
@@ -109,16 +109,7 @@ const Navbar = () => {
   const linkClass = (name, extra = '') =>
     `nav-link${extra ? ' ' + extra : ''}${isActive(name) ? ' active' : ''}`
 
-  const handleIndustryClick = (slug) => {
-    closeAll()
-    navigate(`/industries/${slug}`)
-  }
-
-  const handleAiClick = (slug) => {
-    closeAll()
-    navigate(`/ai/${slug}`)
-  }
-
+  
   const handleNavClick = (e, href) => {
     e.preventDefault()
     closeAll()
@@ -163,7 +154,7 @@ const Navbar = () => {
         <div className={`nav-menu ${menuOpen ? 'active' : ''} ${openMenu ? 'has-open-dropdown' : ''}`}>
           {/* About */}
           <a
-            href="#about"
+            href="/#about"
             className={linkClass('about')}
             {...activeProps('about')}
             onClick={(e) => handleNavClick(e, '#about')}
@@ -173,7 +164,7 @@ const Navbar = () => {
 
           {/* Services */}
           <a
-            href="#services"
+            href="/#services"
             className={linkClass('services')}
             {...activeProps('services')}
             onClick={(e) => handleNavClick(e, '#services')}
@@ -224,13 +215,11 @@ const Navbar = () => {
                   {industriesData.map((industry, index) => {
                     const IndustryIcon = industry.icon;
                     return (
-                      <div
+                      <Link
                         key={index}
                         className="dropdown-item ai-dropdown-item"
-                        role="link"
-                        tabIndex={0}
-                        onClick={() => handleIndustryClick(industry.slug)}
-                        onKeyDown={(e) => { if (e.key === 'Enter') handleIndustryClick(industry.slug) }}
+                        to={`/industries/${industry.slug}/`}
+                        onClick={closeAll}
                       >
                         <div className="dropdown-icon-wrapper">
                           <IndustryIcon className="dropdown-icon" />
@@ -239,7 +228,7 @@ const Navbar = () => {
                           <span className="dropdown-item-title">{industry.name}</span>
                           <p className="dropdown-item-desc">{industry.shortDescription}</p>
                         </div>
-                      </div>
+                      </Link>
                     );
                   })}
                 </div>
@@ -283,7 +272,7 @@ const Navbar = () => {
                   </div>
                   <h3>GenAI & AI Agents</h3>
                   <p>Automate and innovate with intelligent AI solutions for modern enterprises.</p>
-                  <button onClick={() => handleAiClick('custom-ai-services')} className="btn-view-more">View More</button>
+                  <Link to="/ai/" onClick={closeAll} className="btn-view-more">View all AI services</Link>
                 </div>
 
                 {/* Right Grid */}
@@ -291,13 +280,11 @@ const Navbar = () => {
                   {aiData.map((ai, index) => {
                     const AiIcon = ai.icon;
                     return (
-                      <div
+                      <Link
                         key={index}
                         className="dropdown-item ai-dropdown-item"
-                        role="link"
-                        tabIndex={0}
-                        onClick={() => handleAiClick(ai.slug)}
-                        onKeyDown={(e) => { if (e.key === 'Enter') handleAiClick(ai.slug) }}
+                        to={`/ai/${ai.slug}/`}
+                        onClick={closeAll}
                       >
                         <div className="dropdown-icon-wrapper">
                           <AiIcon className="dropdown-icon" />
@@ -306,7 +293,7 @@ const Navbar = () => {
                           <span className="dropdown-item-title">{ai.name}</span>
                           <p className="dropdown-item-desc">{ai.shortDescription}</p>
                         </div>
-                      </div>
+                      </Link>
                     );
                   })}
                 </div>
@@ -320,27 +307,27 @@ const Navbar = () => {
 
           {/* Insights (mobile menu only: desktop nav is already full) */}
           <a
-            href="/insights"
+            href="/insights/"
             className={linkClass('insights', 'nav-link--mobile-only')}
             {...activeProps('insights')}
-            onClick={(e) => { e.preventDefault(); closeAll(); navigate('/insights') }}
+            onClick={(e) => { e.preventDefault(); closeAll(); navigate('/insights/') }}
           >
             Insights
           </a>
 
           {/* Portfolio */}
           <a
-            href="/portfolio"
+            href="/portfolio/"
             className={linkClass('portfolio')}
             {...activeProps('portfolio')}
-            onClick={(e) => { e.preventDefault(); navigate('/portfolio') }}
+            onClick={(e) => { e.preventDefault(); navigate('/portfolio/') }}
           >
             Portfolio
           </a>
 
           {/* Contact */}
           <a
-            href="#contact"
+            href="/#contact"
             className={linkClass('contact')}
             {...activeProps('contact')}
             onClick={(e) => handleNavClick(e, '#contact')}
