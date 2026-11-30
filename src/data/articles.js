@@ -3,6 +3,141 @@ const DATE = '2026-11-26'
 
 export const articles = [
   {
+    slug: 'custom-software-development-cost',
+    title: 'What does custom software development cost, and what drives the price?',
+    description: 'The factors that set the price of custom software, how to get a quote you can trust, and ways to spend less without cutting corners.',
+    category: 'Software',
+    date: '2026-11-30',
+    readMinutes: 5,
+    tags: ['Custom software', 'Budget', 'Planning'],
+    services: ['custom-software-development', 'web-development', 'app-development'],
+    sections: [
+      {
+        heading: 'Why quotes vary so much',
+        paragraphs: [
+          'Ask five companies to quote the same idea and the numbers can differ several times over. That is rarely because one team is honest and the others are not. Usually each team has imagined a different product.',
+          'Software is priced by the time it takes skilled people to design, build, test and launch it. So the real question is not "what does an app cost" but "how much work does my version need".'
+        ]
+      },
+      {
+        heading: 'The main things that set the price',
+        paragraphs: ['These factors explain most of the difference between a small and a large budget.'],
+        bullets: [
+          'Number of screens and user roles. An admin, a customer and a field worker are three different products in one.',
+          'Business rules. Pricing logic, approvals and exceptions take longer than plain forms.',
+          'Integrations. Each connection to payments, accounting, WhatsApp or an old system adds design and testing.',
+          'Platforms. A web app, an Android app and an iOS app each need work, even when they share code.',
+          'Data migration. Moving years of spreadsheets or an old database cleanly takes real effort.',
+          'Security and compliance. Health, finance and personal data need extra controls and reviews.',
+          'Support after launch. Hosting, monitoring, updates and fixes are a yearly cost, not a one-off.'
+        ]
+      },
+      {
+        heading: 'How to get a quote you can trust',
+        paragraphs: [
+          'A reliable quote comes after a short discovery step, not from a two-line email. Expect the team to ask who will use the software, what happens today, and what must be true on launch day.',
+          'Compare quotes line by line. A good proposal lists the features in scope, what is not included, the timeline, the payment milestones and who owns the code.'
+        ],
+        bullets: [
+          'Ask for a written scope with features listed, not a single total.',
+          'Check what happens if the scope changes halfway.',
+          'Confirm that code, designs and accounts transfer to you.',
+          'Ask how often you will see working software. Every two weeks is a good sign.'
+        ]
+      },
+      {
+        heading: 'Ways to spend less without cutting corners',
+        paragraphs: ['The cheapest project is the one that builds only what is needed first.'],
+        bullets: [
+          'Start with one workflow that hurts the most, then grow from there.',
+          'Use proven building blocks for login, payments and messaging instead of writing them from scratch.',
+          'Choose a web app first if your users are on laptops and phones alike.',
+          'Keep the design simple and consistent. Custom animation is rarely what users pay for.'
+        ]
+      },
+      {
+        heading: "What we'd do",
+        paragraphs: [
+          'We start with a free discovery call, then send a written proposal within 48 hours that lists scope, timeline and cost by milestone. Most first versions are planned for 6 to 10 weeks, with a working demo every two weeks so the budget is never a surprise.'
+        ]
+      }
+    ]
+  },
+  {
+    slug: 'how-to-choose-a-software-development-company',
+    title: 'How to choose a software development company: a practical checklist',
+    description: 'What to check before you hire a software or app development company: proof of work, how they plan, who owns the code and what happens after launch.',
+    category: 'Software',
+    date: '2026-11-30',
+    readMinutes: 5,
+    tags: ['Hiring', 'Vendors', 'Planning'],
+    services: ['custom-software-development', 'web-development', 'app-development'],
+    sections: [
+      {
+        heading: 'Start with your goal, not the company',
+        paragraphs: [
+          'Before you compare companies, write down in a few lines what the software must do, who will use it and when you need it. This turns sales calls into useful conversations, and makes quotes comparable.'
+        ]
+      },
+      {
+        heading: 'Check real proof of work',
+        paragraphs: [
+          'Portfolios are easy to make look good. Ask to see something that is running, and ask what the team itself built.'
+        ],
+        bullets: [
+          'Ask for a live product or a recorded demo, not only screenshots.',
+          'Ask which parts they built and which were done by others.',
+          'Speak to one past client if you can.',
+          'Look for honest notes, such as what went wrong and how they fixed it.'
+        ]
+      },
+      {
+        heading: 'Understand how they plan and report',
+        paragraphs: [
+          'Most failed projects fail on communication, not code. A good company explains how work is planned, how you will see progress and how changes are handled.'
+        ],
+        bullets: [
+          'Is there a discovery step before the full quote?',
+          'Will you see working software regularly, for example every two weeks?',
+          'Who is your day-to-day contact, and how fast do they reply?',
+          'How are new requests priced once work has started?'
+        ]
+      },
+      {
+        heading: 'Protect your business',
+        paragraphs: ['Settle these points in writing before any work starts.'],
+        bullets: [
+          'An NDA before you share detailed ideas or data.',
+          'Code, designs and accounts owned by you, in repositories and cloud accounts you control.',
+          'Access that can be removed when the project ends.',
+          'Clear payment milestones tied to delivered work.'
+        ]
+      },
+      {
+        heading: 'Plan for life after launch',
+        paragraphs: [
+          'Software needs updates, security patches and small changes long after launch. Ask what support looks like, what it costs per month or per hour, and how quickly urgent problems are fixed.'
+        ]
+      },
+      {
+        heading: 'Red flags',
+        bullets: [
+          'A fixed price for a large project after a single short call.',
+          'No written scope, or a scope that only says "as discussed".',
+          'Refusal to transfer code or account ownership.',
+          'Long silences between updates.'
+        ],
+        paragraphs: []
+      },
+      {
+        heading: "How we work",
+        paragraphs: [
+          'At Hunexture we sign an NDA before discovery, send a written proposal within 48 hours of the first call, demo working software every two weeks and transfer the code and IP to you. If another approach fits you better, we will say so.'
+        ]
+      }
+    ]
+  },
+  {
     slug: 'app-or-better-website',
     title: 'Does your small business need an app, or just a better website?',
     description: 'Most small businesses should start with a fast, clear website. Here is how to tell when an app is worth the extra cost and effort.',

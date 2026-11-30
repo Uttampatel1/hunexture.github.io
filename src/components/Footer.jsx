@@ -60,6 +60,7 @@ const Footer = () => {
       { name: 'Contact', href: '#contact' }
     ],
     services: [
+      { name: 'Custom Software', href: 'services/custom-software-development/' },
       { name: 'AI Solutions', href: 'services/ai-solutions/' },
       { name: 'Web Development', href: 'services/web-development/' },
       { name: 'Mobile Apps', href: 'services/app-development/' },

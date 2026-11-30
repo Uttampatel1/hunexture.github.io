@@ -39,6 +39,7 @@ export const aiNav = [
 ]
 
 export const servicesNav = [
+  { slug: "custom-software-development", title: "Custom Software Development", shortDescription: "Business software built around how your team works", features: ["ERP & CRM Modules","Internal Tools & Dashboards","Workflow Automation","Desktop Applications"], icon: FaCogs },
   { slug: "ai-solutions", title: "AI Solutions", shortDescription: "Custom ML models and intelligent automation solutions", features: ["Machine Learning","Neural Networks","Predictive Analytics","Computer Vision"], icon: FaBrain },
   { slug: "web-development", title: "Web Development", shortDescription: "High-performance web applications with modern frameworks", features: ["React/Vue/Angular","Full-Stack Development","Progressive Web Apps","API Integration"], icon: FaCode },
   { slug: "app-development", title: "App Development", shortDescription: "Native and cross-platform mobile experiences", features: ["iOS & Android","React Native","Flutter","Native Performance"], icon: FaMobile },
@@ -74,5 +75,5 @@ export const portfolioNav = [
 ]
 
 // Core software services first; AI is one of them.
-const ORDER = ['web-development', 'app-development', 'ai-solutions', 'cloud-integration', 'uiux-design', 'digital-marketing']
+const ORDER = ['custom-software-development', 'web-development', 'app-development', 'ai-solutions', 'cloud-integration', 'uiux-design', 'digital-marketing']
 servicesNav.sort((a, b) => ORDER.indexOf(a.slug) - ORDER.indexOf(b.slug))
