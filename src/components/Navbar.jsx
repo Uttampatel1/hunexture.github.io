@@ -101,6 +101,7 @@ const Navbar = () => {
     if (name === 'industries') return path.startsWith('/industries')
     if (name === 'ai') return path.startsWith('/ai')
     if (name === 'insights') return path.startsWith('/insights')
+    if (name === 'hire') return path.startsWith('/hire')
     if (name === 'portfolio') return path.startsWith('/portfolio')
     return path === '/' && activeSection === name
   }
@@ -304,6 +305,16 @@ const Navbar = () => {
           </div>
 
 
+
+          {/* Hire (mobile menu only: desktop nav is already full) */}
+          <a
+            href="/hire/"
+            className={linkClass('hire', 'nav-link--mobile-only')}
+            {...activeProps('hire')}
+            onClick={(e) => { e.preventDefault(); closeAll(); navigate('/hire/') }}
+          >
+            Hire Developers
+          </a>
 
           {/* Insights (mobile menu only: desktop nav is already full) */}
           <a

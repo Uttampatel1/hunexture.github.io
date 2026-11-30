@@ -9,6 +9,7 @@ import { industriesData } from '../data/industriesData'
 import { industryExtra } from '../data/industryExtra'
 import { aiExtra } from '../data/aiExtra'
 import { portfolioData } from '../data/portfolioData'
+import { hireData } from '../data/hireData'
 import { insightsStaticPages, insightsDynamicPages } from '../data/insightsSeo'
 
 export const BRAND = 'Hunexture'
@@ -47,6 +48,11 @@ const staticPages = {
     title: 'AI & Machine Learning Development Services | Hunexture',
     description: 'Custom AI, machine learning, NLP, computer vision, generative AI and AI agent development. Production-ready AI solutions from Hunexture.',
     h1: 'AI and machine learning',
+  },
+  '/hire': {
+    title: 'Hire Developers in India | Web, Mobile, AI & Dedicated Teams | Hunexture',
+    description: 'Hire dedicated, full-stack, React, Node.js, mobile, Flutter, Python and AI developers from Hunexture in Ahmedabad, India. NDA first, free call, proposal in 48 hours.',
+    h1: 'Hire developers',
   },
   '/business-profile': {
     title: 'Business Profile | Hunexture',
@@ -117,6 +123,17 @@ const dynamicPages = () => {
       body: compact([section('Services', i.services), section('Benefits', i.benefits), section('Common challenges we solve', i.challenges), section('Why choose Hunexture', i.whyChooseUs), section('How we work', i.process)]),
       faqs: qa((industryExtra[i.slug] || {}).faq),
       parent: { name: 'Industries', path: '/industries' },
+      type: 'Service',
+    }
+  })
+  hireData.forEach((h) => {
+    pages[`/hire/${h.slug}`] = {
+      title: h.title,
+      description: clip(h.description),
+      h1: h.h1,
+      body: compact([section('Skills', h.skills), section('What they build', h.builds)]),
+      faqs: qa(h.faq),
+      parent: { name: 'Hire developers', path: '/hire' },
       type: 'Service',
     }
   })

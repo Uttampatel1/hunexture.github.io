@@ -2,6 +2,7 @@
 // prerender step, so visitors and crawlers see the same internal links.
 import { servicesData } from './servicesData'
 import { articles } from './articles'
+import { hireData } from './hireData'
 
 const serviceForCategory = {
   ai: 'ai-solutions',
@@ -14,7 +15,10 @@ const serviceForCategory = {
 const serviceLink = (s) => ({ label: s.title, path: `/services/${s.slug}/`, description: s.shortDescription })
 const articleLink = (a) => ({ label: a.title, path: `/insights/${a.slug}/`, description: a.description })
 
+const hireLink = (h) => ({ label: h.h1.charAt(0).toUpperCase() + h.h1.slice(1), path: `/hire/${h.slug}/`, description: h.description.split('. ')[0] + '.' })
+
 export const relatedForService = (slug) => [
+  { title: 'Hire developers for this', links: hireData.filter((h) => h.service === `/services/${slug}`).map(hireLink) },
   { title: 'Related guides', links: articles.filter((a) => a.services.includes(slug)).map(articleLink) },
   { title: 'Other services', links: servicesData.filter((s) => s.slug !== slug).map(serviceLink) },
 ]

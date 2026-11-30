@@ -38,6 +38,7 @@ const IndustriesList = lazy(() => import('./components/IndustriesList'))
 const AIList = lazy(() => import('./components/AIList'))
 const InsightsList = lazy(() => import('./components/InsightsList'))
 const InsightPost = lazy(() => import('./components/InsightPost'))
+const HirePage = lazy(() => import('./components/HirePage'))
 const FactsPage = lazy(() => import('./components/FactsPage'))
 const BusinessProfile = lazy(() => import('./components/BusinessProfile'))
 const PortfolioPage = lazy(() => import('./components/PortfolioPage'))
@@ -108,6 +109,8 @@ function App() {
               <Route path="/industries/:slug" element={<IndustryDetail />} />
               <Route path="/ai" element={<AIList />} />
               <Route path="/ai/:slug" element={<AIDetail />} />
+              <Route path="/hire" element={<HirePage />} />
+              <Route path="/hire/:slug" element={<HirePage />} />
               <Route path="/about/facts" element={<FactsPage />} />
               <Route path="/business-profile" element={<BusinessProfile />} />
               <Route path="/privacy-policy" element={<PrivacyPolicy />} />
