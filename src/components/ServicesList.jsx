@@ -15,7 +15,7 @@ const ServicesList = () => {
             <p className="sl-eyebrow brand-eyebrow brand-fade-up">Services</p>
             <h1 id="sl-title" className="sl-title brand-title brand-fade-up">What we <span className="brand-mark">build</span></h1>
             <p className="sl-lede brand-fade-up brand-delay-1">
-              Six disciplines, one team. Most projects combine two or three, for example an AI
+              Seven disciplines, one team. Most projects combine two or three, for example an AI
               feature inside a web app running on cloud infrastructure we set up.
             </p>
           </div>

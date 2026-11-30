@@ -10,7 +10,7 @@ const Services = () => (
         <span className="brand-eyebrow">Services</span>
         <h2 id="services-title">What we build</h2>
         <p>
-          Six disciplines, one team. Most projects combine two or three — for example an AI
+          Seven disciplines, one team. Most projects combine two or three — for example an AI
           feature inside a web app running on cloud infrastructure we set up.
         </p>
       </div>

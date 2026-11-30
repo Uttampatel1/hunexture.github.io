@@ -1,6 +1,51 @@
-import { FaBrain, FaCode, FaMobile, FaCloud, FaPaintBrush, FaRobot, FaChartLine, FaTools, FaCamera, FaComments, FaShoppingCart, FaBuilding, FaLayerGroup, FaTruck, FaUserFriends, FaHeartbeat, FaBriefcase, FaCloudUploadAlt, FaCubes, FaCodeBranch, FaBolt, FaMagic, FaMobileAlt, FaSearchPlus, FaBullhorn, FaGoogle, FaFacebookF, FaInstagram, FaEnvelope, FaSearch, FaPencilAlt } from 'react-icons/fa';
+import { FaBrain, FaCode, FaMobile, FaCloud, FaPaintBrush, FaRobot, FaChartLine, FaTools, FaCamera, FaComments, FaShoppingCart, FaBuilding, FaLayerGroup, FaTruck, FaUserFriends, FaHeartbeat, FaBriefcase, FaCloudUploadAlt, FaCubes, FaCodeBranch, FaBolt, FaMagic, FaMobileAlt, FaSearchPlus, FaBullhorn, FaGoogle, FaFacebookF, FaInstagram, FaEnvelope, FaSearch, FaPencilAlt, FaCogs } from 'react-icons/fa';
 
 export const servicesData = [
+  {
+    id: 'custom-software-development',
+    slug: 'custom-software-development',
+    icon: FaCogs,
+    title: 'Custom Software Development',
+    shortDescription: 'Business software built around how your team works',
+    description: 'Custom software for the work off-the-shelf tools do not fit: ERP and CRM modules, internal tools, customer portals, workflow automation and desktop apps. We plan with you, build in two-week sprints with a demo each time, and hand over code and documentation you own.',
+    features: ['ERP & CRM Modules', 'Internal Tools & Dashboards', 'Workflow Automation', 'Desktop Applications'],
+    benefits: [
+      'Software that matches your process instead of forcing a new one',
+      'One system in place of spreadsheets and disconnected tools',
+      'Integrations with the accounting, payment and messaging tools you already use',
+      'Full ownership of the code, with no per-user licence fees to us'
+    ],
+    technologies: [
+      { name: 'Node .JS', iconUrl: '/images/tech-icons/nodedotjs.svg' },
+      { name: 'Java', iconUrl: '/images/tech-icons/java.svg' },
+      { name: '.NET', iconUrl: '/images/tech-icons/dotnet.svg' },
+      { name: 'PHP', iconUrl: '/images/tech-icons/php.svg' },
+      { name: 'MySQL', iconUrl: '/images/tech-icons/mysql.svg' },
+      { name: 'MsSQL', iconUrl: '/images/tech-icons/microsoftsqlserver.svg' },
+      { name: 'Mongo DB', iconUrl: '/images/tech-icons/mongodb.svg' },
+      { name: 'Docker', iconUrl: '/images/tech-icons/docker.svg' },
+      { name: 'AWS', iconUrl: '/images/tech-icons/aws.svg' },
+      { name: 'Azure', iconUrl: '/images/tech-icons/azure.svg' }
+    ],
+    process: [
+      { step: 1, title: 'Process Mapping', description: 'We sit with the people who do the work and map how it runs today, including the exceptions' },
+      { step: 2, title: 'Scope & Architecture', description: 'A written scope, screen designs and a system plan you approve before development starts' },
+      { step: 3, title: 'Sprints & Demos', description: 'Two-week sprints with a working demo, so you can change course early' },
+      { step: 4, title: 'Launch & Support', description: 'Data migration, staff training, go-live and ongoing maintenance' }
+    ],
+    useCases: [
+      { title: 'ERP & Inventory', description: 'Stock, purchasing, billing and reports in one system built for your business', icon: FaCubes },
+      { title: 'CRM & Sales Tools', description: 'Lead tracking, follow-ups and quotes connected to WhatsApp and email', icon: FaUserFriends },
+      { title: 'Internal Tools', description: 'Admin panels, approval flows and dashboards that replace manual spreadsheets', icon: FaTools },
+      { title: 'Customer Portals', description: 'Secure portals where customers place orders, track status and download documents', icon: FaLayerGroup }
+    ],
+    faq: [
+      { question: 'When is custom software better than an off-the-shelf tool?', answer: 'When your process is what sets you apart, when you are paying for many tools that do not talk to each other, or when per-user licence costs keep growing. If a standard tool fits well, we will tell you to use it.' },
+      { question: 'How long does custom software take to build?', answer: 'A focused first version usually takes 6 to 10 weeks. Larger systems such as a full ERP are delivered in stages over a few months, with working parts released along the way.' },
+      { question: 'Who owns the code?', answer: 'You do. Source code, designs and documentation transfer to you, and the code lives in a repository you control.' },
+      { question: 'Can you connect it to the tools we already use?', answer: 'Yes. We integrate with accounting, payment, messaging and cloud tools through their APIs, and can import data from spreadsheets or older systems.' }
+    ]
+  },
   {
     id: 'ai-solutions',
     slug: 'ai-solutions',
@@ -517,5 +562,5 @@ export const getAllServiceSlugs = () => {
 };
 
 // Core software services first; AI is one of them.
-const ORDER = ['web-development', 'app-development', 'ai-solutions', 'cloud-integration', 'uiux-design', 'digital-marketing']
+const ORDER = ['custom-software-development', 'web-development', 'app-development', 'ai-solutions', 'cloud-integration', 'uiux-design', 'digital-marketing']
 servicesData.sort((a, b) => ORDER.indexOf(a.slug) - ORDER.indexOf(b.slug))

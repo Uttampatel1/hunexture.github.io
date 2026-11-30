@@ -107,7 +107,26 @@ const Marketing = () => (
   </>
 )
 
+// Custom software: screens and an API in front of one shared database
+const Software = () => (
+  <>
+    <rect className="sch-draw" pathLength="1" x="16" y="16" width="64" height="40" rx="4" />
+    <rect className="sch-draw" pathLength="1" x="16" y="70" width="64" height="40" rx="4" />
+    <rect className="sch-draw" pathLength="1" x="104" y="43" width="52" height="40" rx="4" />
+    <path className="sch-draw sch-thin" pathLength="1" d="M80 36 H92 V63 H104 M80 90 H92 V63" />
+    <path className="sch-draw sch-thin" pathLength="1" d="M156 63 H184" />
+    <path className="sch-flow" d="M156 63 H184" />
+    <ellipse className="sch-draw" pathLength="1" cx="206" cy="48" rx="22" ry="7" />
+    <path className="sch-draw" pathLength="1" d="M184 48 V80 A22 7 0 0 0 228 80 V48" />
+    <circle className="sch-node sch-node--on" cx="130" cy="63" r="5" />
+    <text className="sch-label" x="48" y="40" textAnchor="middle">staff</text>
+    <text className="sch-label" x="48" y="94" textAnchor="middle">clients</text>
+    <text className="sch-label" x="206" y="106" textAnchor="middle">data</text>
+  </>
+)
+
 const SHAPES = {
+  'custom-software-development': Software,
   'ai-solutions': Ai,
   'web-development': Web,
   'app-development': App,
