@@ -6,6 +6,8 @@ import { ServiceSchematic } from './ServiceSchematic'
 import './ServiceDetail.css'
 import BrandTitle from './BrandMark'
 import './brand.css'
+import RelatedLinks from './RelatedLinks'
+import { relatedForService } from '../data/related'
 
 
 
@@ -241,6 +243,8 @@ const ServiceDetail = ({ serviceSlug }) => {
           </div>
         </section>
       )}
+
+      <RelatedLinks groups={relatedForService(service.slug)} />
 
       {/* ─── Bottom CTA ──────────────────────────────────────────────── */}
       <section className="sd-cta">

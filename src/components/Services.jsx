@@ -20,7 +20,7 @@ const Services = () => (
           const Icon = service.icon
           return (
             <li key={service.slug} className="svc-row">
-              <Link to={`/services/${service.slug}`} className="svc-link">
+              <Link to={`/services/${service.slug}/`} className="svc-link">
                 <span className="svc-icon" aria-hidden="true"><Icon /></span>
                 <span className="svc-name">{service.title}</span>
                 <span className="svc-summary">{service.shortDescription}</span>
@@ -31,6 +31,10 @@ const Services = () => (
           )
         })}
       </ul>
+
+      <div className="svc-all">
+        <Link to="/services/" className="bp-btn bp-btn-ghost">Compare all services</Link>
+      </div>
     </div>
   </section>
 )

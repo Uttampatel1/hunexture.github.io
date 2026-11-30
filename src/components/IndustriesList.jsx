@@ -95,7 +95,7 @@ const IndustriesList = () => {
               const meta = industryMeta[ind.slug]
               return (
                 <li key={ind.slug}>
-                  <Link to={`/industries/${ind.slug}`} className="pk-card il-card brand-card">
+                  <Link to={`/industries/${ind.slug}/`} className="pk-card il-card brand-card">
                     <span className="pk-card-top">
                       <span className="pk-icon" aria-hidden="true"><Icon /></span>
                       <span className="il-card-group">{CLUSTER_LABEL[meta?.cluster]}</span>
@@ -161,7 +161,7 @@ const IndustriesList = () => {
                     <li key={s.label}><b>{s.value}</b><span>{s.label}</span></li>
                   ))}
                 </ul>
-                <Link to={`/industries/${active.slug}`} className="il-link brand-link">Full {active.name.toLowerCase()} page</Link>
+                <Link to={`/industries/${active.slug}/`} className="il-link brand-link">Full {active.name.toLowerCase()} page</Link>
               </div>
             </div>
           </div>

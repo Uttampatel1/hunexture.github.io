@@ -3,6 +3,8 @@ import { useParams, Link, useNavigate } from 'react-router-dom';
 import { FaArrowLeft, FaCheck, FaExternalLinkAlt, FaGithub, FaClock, FaUsers, FaIndustry, FaQuoteLeft } from 'react-icons/fa';
 import { getProjectBySlug, getRelatedProjects } from '../data/portfolioData';
 import CoverArt from './CoverArt';
+import RelatedLinks from './RelatedLinks';
+import { relatedForProject } from '../data/related';
 import './PageKit.css';
 import './ProjectDetail.css';
 import BrandTitle from './BrandMark'
@@ -37,7 +39,7 @@ const ProjectDetail = () => {
         <div className="pk-hero-inner">
           <div className="pk-hero-copy">
             <nav className="pk-eyebrow pk-crumbs" aria-label="Breadcrumb">
-              <Link to="/portfolio" className="pd-back brand-link"><FaArrowLeft aria-hidden="true" /> Portfolio</Link>
+              <Link to="/portfolio/" className="pd-back brand-link"><FaArrowLeft aria-hidden="true" /> Portfolio</Link>
               <span aria-hidden="true">/</span><span>{project.categoryLabel}</span>
             </nav>
             <span className="pk-icon-lg" aria-hidden="true"><IconComponent /></span>
@@ -194,7 +196,7 @@ const ProjectDetail = () => {
             <ul className="pk-grid" data-reveal data-reveal-stagger>
               {relatedProjects.map((rp, i) => (
                 <li key={rp.id}>
-                  <Link to={`/portfolio/${rp.slug}`} className="pk-card pd-related brand-card">
+                  <Link to={`/portfolio/${rp.slug}/`} className="pk-card pd-related brand-card">
                     <span className="pd-related-art"><CoverArt category={rp.category} seed={rp.id} /></span>
                     <span className="pd-related-body">
                       <span className="pk-meta">{rp.categoryLabel}</span>
@@ -208,6 +210,8 @@ const ProjectDetail = () => {
           </div>
         </section>
       )}
+
+      <RelatedLinks groups={relatedForProject(project.category)} />
 
       <section className="pk-cta">
         <div className="pk-wrap">

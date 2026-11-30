@@ -16,7 +16,7 @@ import { aiData } from './aiData'
 import { industriesData } from './industriesData'
 
 export const companySummary =
-  'Hunexture is an Ahmedabad-based software company building custom AI & ML solutions, web and mobile apps, and cloud platforms for startups and enterprises worldwide.'
+  'Hunexture is an IT company in Ahmedabad, India, building custom software, websites, mobile apps, cloud platforms and AI solutions for businesses worldwide.'
 
 export const socialProfiles = [
   { name: 'LinkedIn', url: 'https://www.linkedin.com/company/hunexture/' },
@@ -42,19 +42,19 @@ export const getFacts = () => ({
   services: servicesData.map((s) => ({
     name: s.title,
     url: `${SITE_URL}/services/${s.slug}/`,
-    path: `/services/${s.slug}`,
+    path: `/services/${s.slug}/`,
     description: s.shortDescription,
   })),
   ai: aiData.map((a) => ({
     name: a.name,
     url: `${SITE_URL}/ai/${a.slug}/`,
-    path: `/ai/${a.slug}`,
+    path: `/ai/${a.slug}/`,
     description: a.shortDescription,
   })),
   industries: industriesData.map((i) => ({
     name: i.name,
     url: `${SITE_URL}/industries/${i.slug}/`,
-    path: `/industries/${i.slug}`,
+    path: `/industries/${i.slug}/`,
     description: i.shortDescription,
   })),
   stack: builtOnStack,
@@ -84,7 +84,18 @@ export const buildOrganizationLd = () => {
     telephone: contactDetails.phoneHref.replace('tel:', ''),
     address: { '@type': 'PostalAddress', addressLocality: 'Ahmedabad', addressRegion: 'Gujarat', addressCountry: 'IN' },
     areaServed: 'Worldwide',
-    knowsAbout: [...f.services.map((s) => s.name), ...f.ai.map((a) => a.name)],
+    alternateName: 'Hunexture Technologies',
+    slogan: 'Building the Next Human Future',
+    foundingLocation: { '@type': 'Place', name: 'Ahmedabad, Gujarat, India' },
+    knowsAbout: [
+      'Software development',
+      'Custom software development',
+      'IT services',
+      'Website development',
+      'Mobile app development',
+      ...f.services.map((s) => s.name),
+      ...f.ai.map((a) => a.name),
+    ],
     makesOffer: [...f.services, ...f.ai].map((s) => ({
       '@type': 'Offer',
       itemOffered: { '@type': 'Service', name: s.name, description: s.description, url: s.url },

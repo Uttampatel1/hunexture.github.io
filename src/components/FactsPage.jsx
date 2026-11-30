@@ -49,7 +49,7 @@ const FactsPage = () => {
       <Section id="facts-who" title="Who we are">
         <dl className="facts-dl">
           <Row term="Name">{f.name}</Row>
-          <Row term="Type">Software, AI and web development company</Row>
+          <Row term="Type">IT company: software, web, mobile app, cloud and AI development</Row>
           <Row term="Website"><a className="brand-link" href={f.url}>{f.url}</a></Row>
           <Row term="Location">{f.location}</Row>
           <Row term="Serves">Startups, SMEs and enterprises worldwide</Row>

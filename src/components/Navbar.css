@@ -312,6 +312,9 @@
   transition: background-color 0.2s var(--ease-out);
 }
 
+a.dropdown-item { text-decoration: none; color: inherit; }
+a.btn-view-more { display: inline-block; text-decoration: none; text-align: center; }
+
 .dropdown-item:hover {
   background: var(--signal-tint);
 }

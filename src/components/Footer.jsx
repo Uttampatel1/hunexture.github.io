@@ -52,27 +52,27 @@ const Footer = () => {
   const footerLinks = {
     company: [
       { name: 'About', href: '#about' },
-      { name: 'Services', href: '#services' },
-      { name: 'Portfolio', href: 'portfolio' },
-      { name: 'Industries', href: 'industries' },
-      { name: 'AI & Machine Learning', href: 'ai' },
-      { name: 'Insights', href: 'insights' },
+      { name: 'Services', href: 'services/' },
+      { name: 'Portfolio', href: 'portfolio/' },
+      { name: 'Industries', href: 'industries/' },
+      { name: 'AI & Machine Learning', href: 'ai/' },
+      { name: 'Insights', href: 'insights/' },
       { name: 'Contact', href: '#contact' }
     ],
     services: [
-      { name: 'AI Solutions', href: 'services/ai-solutions' },
-      { name: 'Web Development', href: 'services/web-development' },
-      { name: 'Mobile Apps', href: 'services/app-development' },
-      { name: 'UI/UX Design', href: 'services/uiux-design' },
-      { name: 'Cloud Integration', href: 'services/cloud-integration' },
-      { name: 'Digital Marketing', href: 'services/digital-marketing' }
+      { name: 'AI Solutions', href: 'services/ai-solutions/' },
+      { name: 'Web Development', href: 'services/web-development/' },
+      { name: 'Mobile Apps', href: 'services/app-development/' },
+      { name: 'UI/UX Design', href: 'services/uiux-design/' },
+      { name: 'Cloud Integration', href: 'services/cloud-integration/' },
+      { name: 'Digital Marketing', href: 'services/digital-marketing/' }
     ],
     legal: [
-      { name: 'Business Profile', href: 'business-profile' },
-      { name: 'Company facts', href: 'about/facts' },
-      { name: 'Privacy Policy', href: 'privacy-policy' },
-      { name: 'Terms of Service', href: 'terms-of-service' },
-      { name: 'Cookie Policy', href: 'cookie-policy' },
+      { name: 'Business Profile', href: 'business-profile/' },
+      { name: 'Company facts', href: 'about/facts/' },
+      { name: 'Privacy Policy', href: 'privacy-policy/' },
+      { name: 'Terms of Service', href: 'terms-of-service/' },
+      { name: 'Cookie Policy', href: 'cookie-policy/' },
     ]
   }
 
@@ -112,7 +112,7 @@ const Footer = () => {
             <Logo size="large" variant="image" surface="dark" />
             <p className="footer-tagline">Building the Next Human Future</p>
             <p className="footer-description">
-              AI and software engineering for startups and growing businesses.
+              Software, web, mobile app and AI development for startups and growing businesses.
               Based in Ahmedabad, India, working with clients worldwide.
             </p>
             <div className="footer-social">

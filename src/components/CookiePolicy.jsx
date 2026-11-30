@@ -261,8 +261,8 @@ const CookiePolicy = () => {
             <h2>10. Related Policies</h2>
             <p>For more information about how we protect your privacy, please review:</p>
             <ul>
-              <li><a href="/privacy-policy">Privacy Policy</a></li>
-              <li><a href="/terms-of-service">Terms of Service</a></li>
+              <li><a href="/privacy-policy/">Privacy Policy</a></li>
+              <li><a href="/terms-of-service/">Terms of Service</a></li>
             </ul>
           </section>
         </div>

@@ -52,7 +52,7 @@ const InsightsList = () => {
           <ul className="pk-grid" key={active} data-reveal data-reveal-stagger>
             {shown.map((p) => (
               <li key={p.slug}>
-                <Link to={`/insights/${p.slug}`} className="pk-card brand-card">
+                <Link to={`/insights/${p.slug}/`} className="pk-card brand-card">
                   <span className="pk-card-top">
                     <span className="ins-cat">{p.category}</span>
                     <span className="ins-read">{p.readMinutes} min read</span>

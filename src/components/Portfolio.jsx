@@ -60,7 +60,7 @@ const Portfolio = () => {
         <ul key={filter} className="pf-grid" data-reveal data-reveal-stagger>
           {shown.map((project) => (
             <li key={project.id}>
-              <Link to={`/portfolio/${project.slug}`} className="pf-sheet" data-spotlight>
+              <Link to={`/portfolio/${project.slug}/`} className="pf-sheet" data-spotlight>
                 <span className="pf-image" aria-hidden="true"><CoverArt category={project.category} seed={project.id} /></span>
                 <span className="pf-body">
                   <span className="pf-category">{project.categoryLabel}</span>

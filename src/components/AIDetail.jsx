@@ -26,7 +26,7 @@ const AIDetail = () => {
       <main className="theme-ai pk-main aid-missing">
         <h1>AI service not found</h1>
         <p>We could not find that page. Browse all AI solutions instead.</p>
-        <Link className="pk-btn pk-btn--primary brand-btn-primary" to="/ai">All AI solutions</Link>
+        <Link className="pk-btn pk-btn--primary brand-btn-primary" to="/ai/">All AI solutions</Link>
       </main>
     )
   }
@@ -45,7 +45,7 @@ const AIDetail = () => {
         <div className="pk-hero-inner">
           <div className="pk-hero-copy">
             <nav className="pk-eyebrow pk-crumbs" aria-label="Breadcrumb">
-              <Link to="/ai" className="brand-link">AI</Link><span aria-hidden="true">/</span><span>{ai.name}</span>
+              <Link to="/ai/" className="brand-link">AI</Link><span aria-hidden="true">/</span><span>{ai.name}</span>
             </nav>
             <span className="pk-icon-lg" aria-hidden="true"><Icon /></span>
             <h1 id="aid-title" className="pk-title brand-title brand-fade-up"><BrandTitle text={ai.name} /></h1>
@@ -193,7 +193,7 @@ const AIDetail = () => {
               const RIcon = r.icon
               return (
                 <li key={r.slug}>
-                  <Link to={`/ai/${r.slug}`} className="pk-card brand-card"><RIcon aria-hidden="true" /><span>{r.name}</span></Link>
+                  <Link to={`/ai/${r.slug}/`} className="pk-card brand-card"><RIcon aria-hidden="true" /><span>{r.name}</span></Link>
                 </li>
               )
             })}

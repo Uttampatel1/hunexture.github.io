@@ -103,7 +103,7 @@ const TermsOfService = () => {
           <section className="legal-section">
             <h2>6. Privacy and Data Protection</h2>
             <p>
-              Our collection and use of personal information is governed by our <a href="/privacy-policy">Privacy Policy</a>. By using our services, you consent to our collection and use of information as described in the Privacy Policy.
+              Our collection and use of personal information is governed by our <a href="/privacy-policy/">Privacy Policy</a>. By using our services, you consent to our collection and use of information as described in the Privacy Policy.
             </p>
           </section>
 

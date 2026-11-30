@@ -3,7 +3,7 @@ import App from './App';
 
 test('renders the home page hero and main navigation', () => {
   render(<App />);
-  expect(screen.getByRole('heading', { level: 1, name: 'AI software, engineered to spec.' })).toBeInTheDocument();
+  expect(screen.getByRole('heading', { level: 1, name: 'Software, apps and AI, engineered to spec.' })).toBeInTheDocument();
   expect(screen.getAllByRole('navigation').length).toBeGreaterThan(0);
   expect(screen.getByRole('region', { name: 'Technologies we work with' })).toBeInTheDocument();
 });

@@ -26,7 +26,7 @@ const IndustryDetail = () => {
       <main className="theme-ind pk-main idt-missing">
         <h1>Industry not found</h1>
         <p>We could not find that sector. Browse all sectors instead.</p>
-        <Link className="pk-btn pk-btn--primary brand-btn-primary" to="/industries">All industries</Link>
+        <Link className="pk-btn pk-btn--primary brand-btn-primary" to="/industries/">All industries</Link>
       </main>
     )
   }
@@ -47,7 +47,7 @@ const IndustryDetail = () => {
         <div className="pk-hero-inner">
           <div className="pk-hero-copy">
             <nav className="pk-eyebrow pk-crumbs" aria-label="Breadcrumb">
-              <Link to="/industries" className="brand-link">Industries</Link><span aria-hidden="true">/</span><span>{industry.name}</span>
+              <Link to="/industries/" className="brand-link">Industries</Link><span aria-hidden="true">/</span><span>{industry.name}</span>
             </nav>
             <span className="pk-icon-lg" aria-hidden="true"><Icon /></span>
             <h1 id="idt-title" className="pk-title brand-title brand-fade-up"><BrandTitle text={`${industry.name} software built around your requirements`} /></h1>
@@ -112,7 +112,7 @@ const IndustryDetail = () => {
             <ul>
               {extra.ai.map((a) => <li key={a}>{a}</li>)}
             </ul>
-            <Link to="/ai" className="idt-link brand-link">Explore our AI work</Link>
+            <Link to="/ai/" className="idt-link brand-link">Explore our AI work</Link>
           </div>
         </div>
       </section>
@@ -225,7 +225,7 @@ const IndustryDetail = () => {
                 const RIcon = r.icon
                 return (
                   <li key={r.slug}>
-                    <Link to={`/industries/${r.slug}`} className="pk-card brand-card"><RIcon aria-hidden="true" /><span>{r.name}</span></Link>
+                    <Link to={`/industries/${r.slug}/`} className="pk-card brand-card"><RIcon aria-hidden="true" /><span>{r.name}</span></Link>
                   </li>
                 )
               })}

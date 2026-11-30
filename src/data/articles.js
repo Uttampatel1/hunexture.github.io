@@ -10,6 +10,7 @@ export const articles = [
     date: DATE,
     readMinutes: 4,
     tags: ['Website', 'Mobile app', 'Planning'],
+    services: ['web-development', 'app-development', 'uiux-design'],
     sections: [
       {
         heading: 'Start with the real question',
@@ -113,6 +114,7 @@ export const articles = [
     date: DATE,
     readMinutes: 4,
     tags: ['WhatsApp', 'Automation', 'Customer support'],
+    services: ['ai-solutions', 'digital-marketing'],
     sections: [
       {
         heading: 'Why WhatsApp first',
@@ -212,6 +214,7 @@ export const articles = [
     date: DATE,
     readMinutes: 4,
     tags: ['AI', 'Testing', 'Safety'],
+    services: ['ai-solutions'],
     sections: [
       {
         heading: 'AI makes mistakes. Plan for it.',
@@ -311,6 +314,7 @@ export const articles = [
     date: DATE,
     readMinutes: 4,
     tags: ['Chatbot', 'AI agent', 'Planning'],
+    services: ['ai-solutions', 'web-development'],
     sections: [
       {
         heading: 'Two words, two different jobs',

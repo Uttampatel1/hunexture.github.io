@@ -120,7 +120,7 @@ const AIList = () => {
               const Icon = ai.icon
               return (
                 <li key={ai.id}>
-                  <Link to={`/ai/${ai.slug}`} className="pk-card brand-card">
+                  <Link to={`/ai/${ai.slug}/`} className="pk-card brand-card">
                     <span className="pk-card-top">
                       <span className="pk-icon" aria-hidden="true"><Icon /></span>
                       <span className="al-card-count">{ai.whatWeOffer?.length || 0} offers</span>

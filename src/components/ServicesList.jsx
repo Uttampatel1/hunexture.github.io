@@ -31,7 +31,7 @@ const ServicesList = () => {
               return (
                 <li key={service.slug} className="sl-card">
                   <Link
-                    to={`/services/${service.slug}`}
+                    to={`/services/${service.slug}/`}
                     className="sl-card-link brand-card"
                     aria-label={`${service.title}: view details`}
                   >

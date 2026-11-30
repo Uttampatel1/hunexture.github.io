@@ -44,9 +44,9 @@ const BusinessProfile = () => {
           <section className="legal-section">
             <h2>2. About &amp; Services</h2>
             <p>
-              Hunexture is an AI-powered software, web, and app development company.
-              We build custom ML models, cloud-native platforms, and intelligent systems
-              that automate operations and drive measurable business growth.
+              Hunexture is an IT company: we develop custom software, websites, web apps,
+              mobile and desktop apps and cloud platforms, and build AI and machine learning
+              into them where it helps the business.
             </p>
             <p>Core services:</p>
             <ul>

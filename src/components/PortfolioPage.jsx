@@ -81,7 +81,7 @@ const PortfolioPage = () => {
 
           {featured && (
             <div className="pfp-feature-wrap" key={`f-${filter}`} data-reveal>
-              <Link to={`/portfolio/${featured.slug}`} className="pk-card pfp-feature brand-card">
+              <Link to={`/portfolio/${featured.slug}/`} className="pk-card pfp-feature brand-card">
                 <span className="pfp-feature-art"><CoverArt category={featured.category} seed={featured.id} /></span>
                 <span className="pfp-feature-body">
                   <span className="pfp-tag">Featured · {featured.categoryLabel}</span>
@@ -101,7 +101,7 @@ const PortfolioPage = () => {
           <ul className="pk-grid" key={`g-${filter}`} data-reveal data-reveal-stagger>
             {rest.map((p, i) => (
               <li key={p.id}>
-                <Link to={`/portfolio/${p.slug}`} className="pk-card pfp-card brand-card">
+                <Link to={`/portfolio/${p.slug}/`} className="pk-card pfp-card brand-card">
                   <span className="pfp-card-art"><CoverArt category={p.category} seed={p.id} /></span>
                   <span className="pfp-card-body">
                     <span className="pfp-tag">{p.categoryLabel}</span>

@@ -6,6 +6,8 @@ import { companySummary } from '../data/facts'
 import { servicesData } from '../data/servicesData'
 import { aiData } from '../data/aiData'
 import { industriesData } from '../data/industriesData'
+import { industryExtra } from '../data/industryExtra'
+import { aiExtra } from '../data/aiExtra'
 import { portfolioData } from '../data/portfolioData'
 import { insightsStaticPages, insightsDynamicPages } from '../data/insightsSeo'
 
@@ -21,14 +23,14 @@ const clip = (text, max = 158) => {
 
 const staticPages = {
   '/': {
-    title: 'Hunexture | AI-Powered Software, Web & App Development Company',
+    title: 'Hunexture | Software & App Development Company in Ahmedabad',
     description: companySummary,
-    h1: 'AI-powered software, web and app development',
+    h1: 'Software, web, app and AI development',
     faqs: homeFaqs,
   },
   '/services': {
-    title: 'Software Development Services | AI, Web, Mobile, Cloud | Hunexture',
-    description: 'Explore Hunexture services: AI solutions, web development, mobile app development, cloud integration, UI/UX design and digital marketing.',
+    title: 'Software Development Services | Web, Mobile, Cloud & AI | Hunexture',
+    description: 'Hunexture services: custom software and web development, mobile app development, cloud integration, UI/UX design, digital marketing and AI solutions.',
     h1: 'What we build',
   },
   '/portfolio': {
@@ -80,12 +82,15 @@ const section = (heading, items) => {
   return list.length ? { heading, items: list } : null
 }
 const compact = (arr) => arr.filter(Boolean)
+// page-copy FAQs use { q, a }; schema uses { question, answer }
+const qa = (arr) => (arr || []).map((f) => ({ question: f.q, answer: f.a }))
 
 const dynamicPages = () => {
   const pages = {}
   servicesData.forEach((s) => {
     pages[`/services/${s.slug}`] = {
-      title: `${s.title}${/(Solutions|Services)$/.test(s.title) ? "" : " Services"} | ${BRAND}`,
+      title: `${s.title}${/(Solutions|Services)$/.test(s.title) ? "" : " Services"} in Ahmedabad | ${BRAND}`,
+      faqs: s.faq,
       description: clip(s.description),
       h1: s.title,
       body: compact([section('Key features', s.features), section('Benefits', s.benefits), section('How we work', s.process)]),
@@ -99,6 +104,7 @@ const dynamicPages = () => {
       description: clip(a.description || a.shortDescription),
       h1: a.name,
       body: compact([section('What we offer', a.whatWeOffer)]),
+      faqs: qa((aiExtra[a.slug] || {}).faq),
       parent: { name: 'AI & ML', path: '/ai' },
       type: 'Service',
     }
@@ -109,7 +115,7 @@ const dynamicPages = () => {
       description: clip(i.description || i.shortDescription),
       h1: `${i.name} software solutions`,
       body: compact([section('Services', i.services), section('Benefits', i.benefits), section('Common challenges we solve', i.challenges), section('Why choose Hunexture', i.whyChooseUs), section('How we work', i.process)]),
-      faqs: i.faq,
+      faqs: qa((industryExtra[i.slug] || {}).faq),
       parent: { name: 'Industries', path: '/industries' },
       type: 'Service',
     }
@@ -172,7 +178,8 @@ export const buildJsonLd = (seo) => {
         name: seo.h1,
         description: seo.description,
         url: seo.url,
-        provider: { '@type': 'Organization', name: BRAND, url: SITE_URL },
+        serviceType: seo.h1,
+        provider: { '@id': `${SITE_URL}/#organization` },
         areaServed: 'Worldwide',
       })
     } else if (seo.type === 'AboutPage') {

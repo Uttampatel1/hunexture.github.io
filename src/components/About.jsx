@@ -10,7 +10,7 @@ const About = () => (
         <span className="brand-eyebrow">About</span>
         <h2 id="about-title">A senior team that owns the <span className="brand-mark">whole build.</span></h2>
         <p>
-          Hunexture is an AI and software engineering company based in Ahmedabad, India.
+          Hunexture is an IT and software engineering company based in Ahmedabad, India.
           The same engineers scope, design, build and support your product, so nothing gets
           lost between hand-offs.
         </p>
@@ -33,9 +33,9 @@ const About = () => (
             understand the trade-offs, and keep full ownership of what gets built.
           </p>
           <p>
-            Our focus is practical AI — machine learning, LLM features, automation and data
-            pipelines — built into web, mobile and cloud products that are designed to scale
-            from the first pilot users to production.
+            We build custom software, websites, web apps, mobile apps and cloud platforms, and
+            add practical AI (machine learning, LLM features and automation) where it pays back.
+            Everything is designed to scale from the first pilot users to production.
           </p>
         </div>
 
