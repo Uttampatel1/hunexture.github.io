@@ -3,8 +3,8 @@ import { getAllArticles } from './articles'
 
 export const insightsStaticPages = {
   '/insights': {
-    title: 'Insights | Practical Notes on AI, Websites and Automation | Hunexture',
-    description: 'Plain-language articles from Team Hunexture on websites, apps, WhatsApp automation, chatbots and AI features for growing businesses.',
+    title: 'Insights | Guides on Software, Apps, Hiring Developers and AI | Hunexture',
+    description: 'Plain-language guides from Team Hunexture on software costs, hiring developers, outsourcing, apps, websites, automation and AI for growing businesses.',
     h1: 'Insights',
   },
 }

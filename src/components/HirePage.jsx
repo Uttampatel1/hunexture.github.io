@@ -2,6 +2,8 @@ import React, { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { FaUserCheck, FaWhatsapp } from 'react-icons/fa'
 import { hireData, getHireBySlug, hireSteps, hireWhy } from '../data/hireData'
+import { guidesForHire } from '../data/related'
+import RelatedLinks from './RelatedLinks'
 import { engagementModels, contactDetails } from '../data/companyData'
 import BrandTitle from './BrandMark'
 import NotFound from './NotFound'
@@ -191,6 +193,8 @@ const HirePage = () => {
           </ul>
         </div>
       </section>
+
+      <RelatedLinks groups={[{ title: 'Guides for hiring', links: guidesForHire(slug) }]} />
 
       <Cta title={`Ready to hire ${h.role}s?`} text="Tell us what you are building. We reply within one business day." wa={wa} />
     </main>

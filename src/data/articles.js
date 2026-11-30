@@ -3,6 +3,187 @@ const DATE = '2026-11-26'
 
 export const articles = [
   {
+    slug: 'hire-developers-from-india-guide',
+    title: 'Hiring developers from India: a practical guide for overseas companies',
+    description: 'How to hire developers or a development team in India: where it works well, how to check a company, how to run the work across time zones, and what to put in the contract.',
+    category: 'Hiring',
+    date: '2026-11-30',
+    readMinutes: 6,
+    tags: ['Hiring', 'Outsourcing', 'India'],
+    services: ['custom-software-development', 'web-development', 'app-development'],
+    hire: ['offshore-software-development-india', 'hire-dedicated-developers', 'hire-full-stack-developers'],
+    sections: [
+      {
+        heading: 'Why companies hire developers in India',
+        paragraphs: [
+          'India has one of the largest pools of software engineers in the world, strong English, and deep experience with web, mobile, cloud and AI work for clients abroad. For many startups and growing businesses it is a way to build a capable team faster than local hiring allows.',
+          'Cost is part of the reason, but it should not be the only one. The projects that go well are the ones where the client picks a partner for how they communicate and deliver, not only for the rate.'
+        ]
+      },
+      {
+        heading: 'Company, freelancer or your own hire?',
+        paragraphs: ['There are three common routes, and each suits a different situation.'],
+        bullets: [
+          'Freelancers: good for small, well-defined tasks. Risky for a whole product, because design, testing, hosting and holidays all depend on one person.',
+          'A development company: you get a team with design, engineering, QA and a project lead, plus cover when someone is away. Best for building or growing a product.',
+          'Your own entity or employer-of-record hire: makes sense once you need a permanent team of ten or more and want them on your payroll.'
+        ]
+      },
+      {
+        heading: 'How to check a development company',
+        paragraphs: ['A short call tells you a lot. Look for clear answers to these questions.'],
+        bullets: [
+          'Can they show work similar to yours, and explain what they did and why?',
+          'Who exactly will work on your product, and can you meet them before starting?',
+          'How often will you see working software? Every two weeks is a healthy rhythm.',
+          'Is the code in your repository from day one, and does all intellectual property transfer to you?',
+          'Will they sign an NDA before you share details?',
+          'What happens after launch: support, fixes and hosting?'
+        ]
+      },
+      {
+        heading: 'Making time zones work',
+        paragraphs: [
+          'India Standard Time is ahead of the UK and Europe and well ahead of the US, which sounds like a problem but often is not. Agree a daily overlap window of two to four hours for calls and questions, and keep everything else written: tasks on a shared board, decisions in the ticket, short daily updates.',
+          'Done well, work moves forward while you sleep and you start the day with progress to review.'
+        ]
+      },
+      {
+        heading: 'What to put in the contract',
+        bullets: [
+          'Scope or team size, and how changes are agreed.',
+          'Payment by milestone (fixed scope) or monthly per person (dedicated team).',
+          'Ownership of code, designs and accounts transferring to you.',
+          'Confidentiality and data protection terms.',
+          'Notice period and a clean handover if you end the engagement.'
+        ]
+      },
+      {
+        heading: "What we'd do",
+        paragraphs: [
+          'At Hunexture in Ahmedabad we sign an NDA first, hold a free 30-minute discovery call, and send a written proposal within 48 hours with the suggested team, timeline and cost. You meet the engineers before work starts, the code lives in your repositories, and you see a working demo every two weeks.'
+        ]
+      }
+    ]
+  },
+  {
+    slug: 'fixed-price-vs-dedicated-team-vs-hourly',
+    title: 'Fixed price, dedicated team or hourly: which engagement model fits your project?',
+    description: 'A plain comparison of the three ways to pay a software development company, when each one works, and the warning signs for each.',
+    category: 'Hiring',
+    date: '2026-11-30',
+    readMinutes: 5,
+    tags: ['Hiring', 'Budget', 'Planning'],
+    services: ['custom-software-development', 'web-development', 'app-development'],
+    hire: ['hire-dedicated-developers', 'hire-full-stack-developers', 'offshore-software-development-india'],
+    sections: [
+      {
+        heading: 'The short answer',
+        paragraphs: [
+          'Use fixed price when you know exactly what you want built. Use a dedicated team when the product will keep growing. Use hourly (time and materials) when you are still working out what to build.'
+        ]
+      },
+      {
+        heading: 'Fixed price',
+        paragraphs: ['You agree scope, timeline and price up front, and pay per milestone.'],
+        bullets: [
+          'Works for: a defined MVP, a website, a single integration.',
+          'Good: budget certainty and clear deliverables.',
+          'Watch for: a vague scope. If features are not listed in writing, the fixed price is not really fixed.',
+          'Changes go through a change request, so keep the first version small.'
+        ]
+      },
+      {
+        heading: 'Dedicated team',
+        paragraphs: ['Engineers, and design and QA when needed, work only on your product. You pay a monthly rate per person.'],
+        bullets: [
+          'Works for: ongoing product development, a roadmap that changes, extra capacity for your in-house team.',
+          'Good: flexibility, product knowledge that builds up over time, scaling month by month.',
+          'Watch for: no clear priorities. A team needs someone on your side who decides what matters next.'
+        ]
+      },
+      {
+        heading: 'Hourly (time and materials)',
+        paragraphs: ['You pay for hours worked, tracked and reported, usually billed monthly.'],
+        bullets: [
+          'Works for: discovery, technical audits, prototypes, short fixes.',
+          'Good: you only pay for what is done, and can stop any time.',
+          'Watch for: open-ended work with no weekly report. Ask for hours by task.'
+        ]
+      },
+      {
+        heading: 'A common path',
+        paragraphs: [
+          'Many products start with a short paid discovery or a fixed-price MVP, then move to a small dedicated team once real users arrive and the roadmap starts to change every few weeks.'
+        ]
+      },
+      {
+        heading: "What we'd do",
+        paragraphs: [
+          'Hunexture offers all three. On the free discovery call we recommend one based on how settled your scope is, and the written proposal shows the cost for that model so you can compare.'
+        ]
+      }
+    ]
+  },
+  {
+    slug: 'in-house-vs-outsourcing-software-development',
+    title: 'In-house team or outsourcing: how to decide for your software project',
+    description: 'When to hire your own developers, when to outsource software development, and how many businesses combine the two.',
+    category: 'Hiring',
+    date: '2026-11-30',
+    readMinutes: 5,
+    tags: ['Hiring', 'Outsourcing', 'Planning'],
+    services: ['custom-software-development', 'app-development', 'ai-solutions'],
+    hire: ['hire-dedicated-developers', 'offshore-software-development-india', 'hire-ai-developers'],
+    sections: [
+      {
+        heading: 'Start with what the software is for',
+        paragraphs: [
+          'If software is your product, you will want people inside the company who own it long term. If software supports your business, such as an internal tool, a customer app or an integration, an outside team can often build and run it better and sooner.'
+        ]
+      },
+      {
+        heading: 'When an in-house team makes sense',
+        bullets: [
+          'The software is your core product and competitive edge.',
+          'You need daily, face-to-face work with sales, operations or customers.',
+          'You can afford months of hiring, plus salaries, tools and management.',
+          'You already have a technical leader who can build and run the team.'
+        ]
+      },
+      {
+        heading: 'When outsourcing makes sense',
+        bullets: [
+          'You need to start in weeks, not months.',
+          'You need several skills at once: design, web, mobile, cloud, QA, AI.',
+          'The workload goes up and down, so full-time hires would sit idle.',
+          'You do not yet have a technical leader to hire and manage engineers.'
+        ]
+      },
+      {
+        heading: 'The hybrid model',
+        paragraphs: [
+          'Many companies keep a product owner or technical lead in-house and work with an outside team for building. The in-house person sets priorities and reviews work; the partner supplies the engineers. Later, some of those roles can move in-house with a proper handover.'
+        ]
+      },
+      {
+        heading: 'Questions to answer before you decide',
+        bullets: [
+          'Who on your side will make product decisions every week?',
+          'How soon do you need a first version in users\' hands?',
+          'Will you need the same team size in a year?',
+          'Who will own the code, hosting and accounts?'
+        ]
+      },
+      {
+        heading: "What we'd do",
+        paragraphs: [
+          'We are happy to say when hiring in-house is the better choice. If outsourcing fits, we keep code and accounts in your name from day one so you can bring the work in-house later without starting over.'
+        ]
+      }
+    ]
+  },
+  {
     slug: 'custom-software-development-cost',
     title: 'What does custom software development cost, and what drives the price?',
     description: 'The factors that set the price of custom software, how to get a quote you can trust, and ways to spend less without cutting corners.',

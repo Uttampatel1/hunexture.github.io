@@ -78,7 +78,7 @@ const InsightPost = () => {
             {post.sections.map((s) => (
               <section key={s.heading} className="ip-sec">
                 <h2 id={sectionId(s.heading)}>{s.heading}</h2>
-                {s.paragraphs.map((t, i) => <p key={i}>{t}</p>)}
+                {(s.paragraphs || []).map((t, i) => <p key={i}>{t}</p>)}
                 {s.bullets && (
                   <ul>
                     {s.bullets.map((b) => <li key={b}>{b}</li>)}

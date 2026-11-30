@@ -13,7 +13,7 @@ const { portfolioData } = require('../src/data/portfolioData')
 const { articles, formatDate } = require('../src/data/articles')
 const { hireData, hireSteps, hireWhy } = require('../src/data/hireData')
 const { engagementModels } = require('../src/data/companyData')
-const { relatedForService, relatedForArticle, relatedForProject } = require('../src/data/related')
+const { relatedForService, relatedForArticle, relatedForProject, guidesForHire } = require('../src/data/related')
 
 const link = (path) => `${SITE_URL}${path}/`
 const clean = (s) => String(s == null ? '' : s).trim()
@@ -158,6 +158,7 @@ const hire = (slug) => {
     ...list('Ways to engage', engagementModels.map((m) => ({ b: m.name, t: `${m.howItWorks} Best for: ${m.bestFor}. Pricing: ${m.pricing}.` }))),
     ...list('How hiring works', hireSteps.map((x, i) => ({ b: `${i + 1}. ${x.title}`, t: x.description }))),
     ...faqs(h.faq, 'q', 'a'),
+    ...list('Guides', guidesForHire(slug).map((l) => ({ b: l.label, t: l.description, href: link(l.path.replace(/\/$/, '')) }))),
     ...list('Related', [{ b: 'Service', t: 'Full service page', href: link(h.service) }, ...hireData.filter((x) => x.slug !== slug).map((x) => ({ b: x.name, href: link(`/hire/${x.slug}`) }))]),
     ...contactBlocks(),
   ]

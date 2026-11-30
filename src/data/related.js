@@ -26,9 +26,14 @@ export const relatedForService = (slug) => [
 export const relatedForArticle = (slug) => {
   const article = articles.find((a) => a.slug === slug)
   if (!article) return []
-  return [{ title: 'Related services', links: servicesData.filter((s) => article.services.includes(s.slug)).map(serviceLink) }]
+  return [
+    { title: 'Hire developers', links: hireData.filter((h) => (article.hire || []).includes(h.slug)).map(hireLink) },
+    { title: 'Related services', links: servicesData.filter((s) => article.services.includes(s.slug)).map(serviceLink) },
+  ]
 }
 
 export const relatedForProject = (category) => [
   { title: 'Related service', links: servicesData.filter((s) => s.slug === serviceForCategory[category]).map(serviceLink) },
 ]
+
+export const guidesForHire = (slug) => articles.filter((a) => (a.hire || []).includes(slug)).map(articleLink)
