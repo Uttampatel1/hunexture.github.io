@@ -55,6 +55,7 @@ const Footer = () => {
       { name: 'About', href: '#about' },
       { name: 'Services', href: 'services/' },
       { name: 'Portfolio', href: 'portfolio/' },
+      { name: 'Hire Developers', href: 'hire/' },
       { name: 'Industries', href: 'industries/' },
       { name: 'AI & Machine Learning', href: 'ai/' },
       { name: 'Insights', href: 'insights/' },

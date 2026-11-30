@@ -455,7 +455,7 @@ export const portfolioData = [
     title: 'E-Commerce Digital Marketing Campaign',
     category: 'marketing',
     categoryLabel: 'Digital Marketing',
-    shortDescription: 'Multi-channel marketing campaign that drove 300% revenue growth for online retailer.',
+    shortDescription: 'Multi-channel SEO, paid search and social campaign for an online retailer.',
     description: 'A comprehensive digital marketing strategy combining SEO, paid advertising, social media, and content marketing to dramatically increase online sales and brand awareness for a growing e-commerce business.',
     image: `url(${process.env.PUBLIC_URL}/images/portfolio/digital-marketing.svg)`,
     tags: ['SEO', 'Google Ads', 'Social Media', 'Content Marketing'],

@@ -164,6 +164,7 @@ const llms =
   `Hunexture offers ${facts.services.map((s) => s.name).join(', ')}. Pages below are available as Markdown (.md); the whole site is in one file at ${SITE_URL}/llms-full.txt.\n` +
   `\n## Company\n- [Home](${md('/')}): ${pages['/'].description}\n- [Company facts](${md('/about/facts')}): ${pages['/about/facts'].description}\n- [Business profile](${md('/business-profile')}): ${pages['/business-profile'].description}\n- [Full site content](${SITE_URL}/llms-full.txt): Every page of this site as one Markdown document.\n` +
   group('Services', '/services/', ['/services']) +
+  group('Hire developers', '/hire/', ['/hire']) +
   group('AI & machine learning', '/ai/', ['/ai']) +
   group('Industries', '/industries/', ['/industries']) +
   group('Insights', '/insights/', ['/insights']) +

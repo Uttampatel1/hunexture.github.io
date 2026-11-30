@@ -1,0 +1,18 @@
+.hire-card { display: block; height: 100%; color: inherit; text-decoration: none; }
+.hire-card:hover h3 { color: var(--signal-deep); }
+.hire-promises { margin-top: var(--space-6); }
+.hire-more { margin-top: var(--space-4); }
+.pk-tile p + p { margin-top: var(--space-3); }
+.hire-steps {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.hire-steps .pk-num { margin-bottom: var(--space-3); }
+.hire-steps h3 { font-size: var(--fs-body); }
+@media (max-width: 1024px) { .hire-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .hire-steps { grid-template-columns: minmax(0, 1fr); } }
+.hire-wa svg { margin-right: 6px; }

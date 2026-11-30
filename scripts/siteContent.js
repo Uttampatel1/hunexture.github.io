@@ -11,6 +11,8 @@ const { industriesData } = require('../src/data/industriesData')
 const { industryExtra } = require('../src/data/industryExtra')
 const { portfolioData } = require('../src/data/portfolioData')
 const { articles, formatDate } = require('../src/data/articles')
+const { hireData, hireSteps, hireWhy } = require('../src/data/hireData')
+const { engagementModels } = require('../src/data/companyData')
 const { relatedForService, relatedForArticle, relatedForProject } = require('../src/data/related')
 
 const link = (path) => `${SITE_URL}${path}/`
@@ -146,6 +148,21 @@ const article = (slug) => {
   ]
 }
 
+const hire = (slug) => {
+  const h = hireData.find((x) => x.slug === slug)
+  return [
+    ...para('Overview', h.intro),
+    ...list('Skills', h.skills),
+    ...list('What they build', h.builds),
+    ...list('Why hire through Hunexture', hireWhy.map((w) => ({ b: w.title, t: w.description }))),
+    ...list('Ways to engage', engagementModels.map((m) => ({ b: m.name, t: `${m.howItWorks} Best for: ${m.bestFor}. Pricing: ${m.pricing}.` }))),
+    ...list('How hiring works', hireSteps.map((x, i) => ({ b: `${i + 1}. ${x.title}`, t: x.description }))),
+    ...faqs(h.faq, 'q', 'a'),
+    ...list('Related', [{ b: 'Service', t: 'Full service page', href: link(h.service) }, ...hireData.filter((x) => x.slug !== slug).map((x) => ({ b: x.name, href: link(`/hire/${x.slug}`) }))]),
+    ...contactBlocks(),
+  ]
+}
+
 const indexOf = (title, rows) => [H2(title), UL(rows)]
 const relatedBlocks = (groups) => groups.flatMap((g) => list(g.title, g.links.map((l) => ({ b: l.label, t: l.description, href: link(l.path.replace(/\/$/, '')) }))))
 
@@ -180,6 +197,8 @@ const buildDoc = (seo) => {
       return [P('Illustrative example projects. Metrics shown on the site are illustrative, not verified client results.'), UL(portfolioData.map((p) => ({ b: p.title, t: p.shortDescription, href: link(`/portfolio/${p.slug}`) })))]
     if (path === '/insights')
       return indexOf('Articles', articles.map((a) => ({ b: a.title, t: a.description, href: link(`/insights/${a.slug}`) })))
+    if (path === '/hire') return [...indexOf('Developers you can hire', hireData.map((h) => ({ b: h.name, t: h.description, href: link(`/hire/${h.slug}`) }))), ...list('How hiring works', hireSteps.map((x, i) => ({ b: `${i + 1}. ${x.title}`, t: x.description }))), ...contactBlocks()]
+    if (seg[0] === 'hire' && seg[1]) return hire(seg[1])
     if (seg[0] === 'services' && seg[1]) return [...service(seg[1]), ...relatedBlocks(relatedForService(seg[1]))]
     if (seg[0] === 'ai' && seg[1]) return aiSolution(seg[1])
     if (seg[0] === 'industries' && seg[1]) return industry(seg[1])
