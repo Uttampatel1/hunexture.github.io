@@ -19,6 +19,7 @@ export const companySummary =
   'Hunexture is an IT company in Ahmedabad, India, building custom software, websites, mobile apps, cloud platforms and AI solutions for businesses worldwide.'
 
 export const socialProfiles = [
+  { name: 'Google Business Profile', url: contactDetails.googleEntityUrl },
   { name: 'LinkedIn', url: 'https://www.linkedin.com/company/hunexture/' },
   { name: 'X (Twitter)', url: 'https://x.com/hunexture' },
   { name: 'Instagram', url: 'https://www.instagram.com/hunexture' },
@@ -101,6 +102,7 @@ export const buildOrganizationLd = () => {
       itemOffered: { '@type': 'Service', name: s.name, description: s.description, url: s.url },
     })),
     sameAs: f.social.map((s) => s.url),
+    hasMap: contactDetails.googleProfileUrl,
     contactPoint: {
       '@type': 'ContactPoint',
       contactType: 'sales',

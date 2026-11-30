@@ -20,7 +20,10 @@ export const contactDetails = {
   phoneDisplay: '+91 90672 62552',
   phoneHref: 'tel:+919067262552',
   whatsappNumber: '919067262552',
-  location: 'Ahmedabad, Gujarat, India'
+  location: 'Ahmedabad, Gujarat, India',
+  // Google Business Profile: share link for people, knowledge-graph URL for schema
+  googleProfileUrl: 'https://share.google/WwUzBeM427U2nVyMb',
+  googleEntityUrl: 'https://www.google.com/search?kgmid=/g/11yts45l88'
 }
 
 // Technologies we build on. These are tools, NOT certifications or partnerships.

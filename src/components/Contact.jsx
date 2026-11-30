@@ -1,5 +1,5 @@
 import React, { useState, useRef } from 'react'
-import { FaEnvelope, FaPhone, FaMapMarkerAlt, FaLinkedin, FaTwitter, FaInstagram, FaWhatsapp } from 'react-icons/fa'
+import { FaEnvelope, FaPhone, FaMapMarkerAlt, FaLinkedin, FaTwitter, FaInstagram, FaWhatsapp, FaGoogle } from 'react-icons/fa'
 import { contactDetails } from '../data/companyData'
 import { trackEvent } from '../utils/analytics'
 import './Contact.css'
@@ -113,12 +113,13 @@ const Contact = () => {
       icon: <FaMapMarkerAlt />,
       title: 'Location',
       content: contactDetails.location,
-      link: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(contactDetails.location)}`,
+      link: contactDetails.googleProfileUrl,
       external: true
     }
   ]
 
   const socialLinks = [
+    { icon: <FaGoogle />, name: 'Google Business Profile', url: contactDetails.googleProfileUrl },
     { icon: <FaLinkedin />, name: 'LinkedIn', url: 'https://www.linkedin.com/company/hunexture/' },
     { icon: <FaTwitter />, name: 'Twitter', url: 'https://x.com/hunexture' },
     { icon: <FaInstagram />, name: 'Instagram', url: 'https://www.instagram.com/hunexture' }
