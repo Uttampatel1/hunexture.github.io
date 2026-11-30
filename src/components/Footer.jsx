@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react'
 import { useNavigate, useLocation } from 'react-router-dom'
-import { FaLinkedin, FaTwitter, FaInstagram, FaArrowUp } from 'react-icons/fa'
+import { FaLinkedin, FaTwitter, FaInstagram, FaArrowUp, FaGoogle } from 'react-icons/fa'
+import { contactDetails } from '../data/companyData'
 import Logo from './Logo'
 import './Footer.css'
 
@@ -78,6 +79,7 @@ const Footer = () => {
   }
 
   const socialLinks = [
+    { icon: <FaGoogle />, url: contactDetails.googleProfileUrl, name: 'Google Business Profile' },
     { icon: <FaLinkedin />, url: 'https://www.linkedin.com/company/hunexture/', name: 'LinkedIn' },
     // { icon: <FaGithub />, url: 'https://github.com/hunexture', name: 'GitHub' },
     { icon: <FaTwitter />, url: 'https://x.com/hunexture', name: 'Twitter' },
